@@ -1,0 +1,19 @@
+{
+  "name": "caleb-port-server",
+  "private": true,
+  "version": "1.0.0",
+  "description": "API for the Caleb Ozovehe portfolio (MongoDB + Cloudinary). Deploy this folder to Render.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.10.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

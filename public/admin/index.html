@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Admin — Caleb Ozovehe Portfolio</title>
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+  <!-- Login -->
+  <div class="login" id="loginView" hidden>
+    <form class="login-card" id="loginForm">
+      <div class="logo-sq"></div>
+      <h1>Admin login</h1>
+      <p class="muted">Caleb Ozovehe Portfolio</p>
+      <label>Password
+        <input type="password" id="loginPass" autocomplete="current-password" required autofocus>
+      </label>
+      <button class="btn primary" type="submit">Log in</button>
+      <p class="error" id="loginErr"></p>
+      <a class="muted small" href="/">← Back to website</a>
+    </form>
+  </div>
+
+  <!-- App -->
+  <div class="app" id="appView" hidden>
+    <aside class="side">
+      <div class="side-brand"><span class="logo-sq sm"></span> Admin</div>
+      <nav id="tabs">
+        <button data-tab="dashboard" class="active">Dashboard</button>
+        <button data-tab="profile">Profile &amp; About</button>
+        <button data-tab="cv">CV</button>
+        <button data-tab="sections">Work &amp; Sections</button>
+        <button data-tab="library">Image Library</button>
+        <button data-tab="settings">Settings</button>
+      </nav>
+      <div class="side-foot">
+        <a href="/" target="_blank" class="btn ghost">View website ↗</a>
+        <button class="btn ghost" id="logoutBtn">Log out</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="bar">
+        <h1 id="tabTitle">Dashboard</h1>
+        <div class="bar-actions">
+          <span class="status" id="saveStatus">All changes saved</span>
+          <button class="btn primary" id="saveBtn" disabled>Save changes</button>
+        </div>
+      </header>
+      <div class="notice" id="pwNotice" hidden>
+        You are still using the starting password. <button class="link" data-goto="settings">Change it now</button> so nobody else can log in.
+      </div>
+      <div id="view" class="view"></div>
+    </main>
+  </div>
+
+  <!-- Image picker -->
+  <div class="modal" id="picker" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2>Choose an image</h2>
+        <button class="x" id="pickerClose" aria-label="Close">×</button>
+      </div>
+      <label class="btn primary upload-btn">Upload new image<input type="file" accept="image/*" id="pickerUpload" hidden></label>
+      <div class="lib-grid" id="pickerGrid"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>

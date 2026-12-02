@@ -1,0 +1,477 @@
+{
+  "profile": {
+    "name": "Caleb Ozovehe",
+    "title": "Graphics Designer",
+    "tagline": "Portfolio",
+    "roles": [
+      "Graphics Designer",
+      "Brand Identity Designer",
+      "Flyer & Print Designer",
+      "Book Cover Designer",
+      "UI/UX Enthusiast"
+    ],
+    "startYear": 2018,
+    "location": "Nigeria",
+    "photo": "/uploads/caleb-portrait.png",
+    "coverPhoto": "/uploads/caleb-cover.png",
+    "email": "calebson30@gmail.com",
+    "phones": [
+      "+2349034889676",
+      "+2349035237626"
+    ],
+    "social": [
+      {
+        "label": "Instagram",
+        "url": ""
+      },
+      {
+        "label": "LinkedIn",
+        "url": ""
+      }
+    ],
+    "aboutHeading": "Hello! I’m Caleb Ozovehe",
+    "about": [
+      "I’m a Nigerian by nationality with an avid passion for design in general (since 2018), however my forte and my main involvement is with graphic design and print media and I have extensive love for UI/UX, Front-end Web Design and Graphic Design.",
+      "Throughout my career, I have always tried to ensure that the passion and enthusiasm for my work has shone through. Despite my success as a freelance designer, I have found that it is through a team that I have achieved my greatest potential.",
+      "The ability to self-motivate allows me to perform various tasks at once showing myself to be fully committed, organised and competent in working under pressured situations and tight deadlines as I know its importance in any industry. Hence, I have braced my challenges and used them to fuel my ambition and maintain my own high standards."
+    ]
+  },
+  "cv": {
+    "skills": [
+      {
+        "name": "Photoshop",
+        "level": 50
+      },
+      {
+        "name": "Illustrator",
+        "level": 41
+      },
+      {
+        "name": "Pixellab",
+        "level": 85
+      },
+      {
+        "name": "Canva",
+        "level": 85
+      },
+      {
+        "name": "CapCut",
+        "level": 85
+      },
+      {
+        "name": "Coreldraw",
+        "level": 100
+      },
+      {
+        "name": "MS Word",
+        "level": 64
+      },
+      {
+        "name": "Powerpoint",
+        "level": 52
+      }
+    ],
+    "education": [
+      {
+        "years": "2019-2021",
+        "title": "ND, Pharmaceutical Technology",
+        "school": "Moshood Abiola Polytechnic"
+      },
+      {
+        "years": "2022-2024",
+        "title": "HND, Pharmaceutical Technology",
+        "school": "Moshood Abiola Polytechnic"
+      }
+    ],
+    "awards": [
+      {
+        "year": "2024",
+        "title": "Award of Recognition for Volunteering at SkillUp Summit"
+      },
+      {
+        "year": "2025",
+        "title": "Award of Recognition for Volunteering at SkillUp Summit"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Mummy Joshua Computers",
+        "period": "2015-2017",
+        "role": "Intern",
+        "description": "I had a period of work experience here. I added up to my self-taught learning process by experiencing how the team works with clients, jog ideas and strive to offer what the client wants to gain, a functional and professional design."
+      },
+      {
+        "company": "Sulex Prints",
+        "period": "2018",
+        "role": "Graphic Designer",
+        "description": "Most of my time at Daflib I learnt how print media really works at the printing warehouse."
+      },
+      {
+        "company": "Cre8tif Design",
+        "period": "2019 till present",
+        "role": "Lead Graphic Designer",
+        "description": "Overseeing, illustrating and designing all elements for the brands (both old and new) whilst working closely with the CEO & founder on digital creatives whilst managing other designers/photographers/copywriters/project managers. During this period I worked on many social media designs, marketing designs & web design projects."
+      }
+    ],
+    "reference": "If you would like a reference, please don’t hesitate to ask."
+  },
+  "sections": [
+    {
+      "id": "logo-design",
+      "title": "Logo Design",
+      "theme": "cream",
+      "layout": "logos",
+      "visible": true,
+      "description": "Brand marks crafted for businesses, ministries, events and creators.",
+      "items": [
+        {
+          "id": "l1",
+          "title": "Explore With Choice",
+          "image": "/uploads/logo-explore-with-choice.png",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "l2",
+          "title": "Confy Sewlution",
+          "image": "/uploads/logo-confy-sewlution.png",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "l3",
+          "title": "The Graced Ventures",
+          "image": "/uploads/logo-the-graced-ventures.png",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "l4",
+          "title": "Cre8tif Design",
+          "image": "/uploads/logo-cre8tif-design.png",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "l5",
+          "title": "AnnAffairs",
+          "image": "/uploads/logo-annaffairs.png",
+          "description": "Cakes · Pastries · Events",
+          "featured": false
+        },
+        {
+          "id": "l6",
+          "title": "Jay’s Media",
+          "image": "/uploads/logo-jays-media.png",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "l7",
+          "title": "AceFest",
+          "image": "/uploads/logo-acefest.jpg",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "l8",
+          "title": "Bew Phonics",
+          "image": "/uploads/logo-bew-phonics.jpg",
+          "description": "Polished speech. Powerful impact.",
+          "featured": false
+        },
+        {
+          "id": "l9",
+          "title": "C-Automobiles",
+          "image": "/uploads/logo-c-automobiles.jpg",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "l10",
+          "title": "HolyNation",
+          "image": "/uploads/logo-holynation.jpg",
+          "description": "Where godly vibes meet daily life",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "event-branding",
+      "title": "Event Branding",
+      "theme": "cream",
+      "layout": "carousel",
+      "visible": true,
+      "description": "Full campaign creatives for the SkillUp Summit, Abeokuta.",
+      "items": [
+        {
+          "id": "e1",
+          "title": "Unlocking Youth Potential",
+          "image": "/uploads/event-1.jpg",
+          "description": "SkillUp Summit main event flyer",
+          "featured": true
+        },
+        {
+          "id": "e2",
+          "title": "Call for Vendors",
+          "image": "/uploads/event-2.jpg",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "e3",
+          "title": "Win a Business Grant",
+          "image": "/uploads/event-3.jpg",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "e4",
+          "title": "Meet Our Pitch Fest Judges",
+          "image": "/uploads/event-4.jpg",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "e5",
+          "title": "Meet Our Host",
+          "image": "/uploads/event-5.jpg",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "e6",
+          "title": "Thank You for Coming",
+          "image": "/uploads/event-6.jpg",
+          "description": "",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "flyer-designs",
+      "title": "Flyer Designs",
+      "theme": "maroon",
+      "layout": "grid",
+      "visible": true,
+      "description": "Social media and print flyers for fashion, food, training and promotions.",
+      "items": [
+        {
+          "id": "f1",
+          "title": "Dinah’s Couture",
+          "image": "/uploads/flyer-1.jpg",
+          "description": "Your vision, my design, limitless style",
+          "featured": true
+        },
+        {
+          "id": "f2",
+          "title": "Suit Haven",
+          "image": "/uploads/flyer-2.jpg",
+          "description": "Defining elegance, one stitch at a time",
+          "featured": false
+        },
+        {
+          "id": "f3",
+          "title": "The Graced Ventures",
+          "image": "/uploads/flyer-3.jpg",
+          "description": "Nature’s goodness, all in one place",
+          "featured": true
+        },
+        {
+          "id": "f4",
+          "title": "Confy Sewlution",
+          "image": "/uploads/flyer-4.jpg",
+          "description": "Rooted in culture, styled for today",
+          "featured": false
+        },
+        {
+          "id": "f5",
+          "title": "Dress, Speak & Act with Confidence",
+          "image": "/uploads/flyer-5.jpg",
+          "description": "Course promo flyer",
+          "featured": false
+        },
+        {
+          "id": "f6",
+          "title": "Dinah Lingerie",
+          "image": "/uploads/flyer-6.jpg",
+          "description": "Feel beautiful from the inside out",
+          "featured": false
+        },
+        {
+          "id": "f7",
+          "title": "Ember Flyer Design Promo",
+          "image": "/uploads/flyer-7.jpg",
+          "description": "Boost your brand with quality design",
+          "featured": true
+        },
+        {
+          "id": "f8",
+          "title": "Bakes by Habiola",
+          "image": "/uploads/flyer-8.jpg",
+          "description": "Where sweetness meets sophistication",
+          "featured": true
+        },
+        {
+          "id": "f9",
+          "title": "AnnAffairs",
+          "image": "/uploads/flyer-9.jpg",
+          "description": "Every bite tells a story of sweetness",
+          "featured": false
+        },
+        {
+          "id": "f10",
+          "title": "The Voice of Grand Occasions",
+          "image": "/uploads/flyer-10.jpg",
+          "description": "",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "book-cover",
+      "title": "Book Cover Designs",
+      "theme": "black",
+      "layout": "carousel",
+      "visible": true,
+      "description": "Covers and 3D mockups for authors.",
+      "items": [
+        {
+          "id": "b1",
+          "title": "From Ugliness to Beauty",
+          "image": "/uploads/book-1.jpg",
+          "description": "Hope Olorunfemi",
+          "featured": true
+        },
+        {
+          "id": "b2",
+          "title": "The Burning Heart",
+          "image": "/uploads/book-2.jpg",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "b3",
+          "title": "The 2nd Room",
+          "image": "/uploads/book-3.jpg",
+          "description": "Miracle Femi Lazarus",
+          "featured": false
+        },
+        {
+          "id": "b4",
+          "title": "Behind the Pulpit",
+          "image": "/uploads/book-4.jpg",
+          "description": "Miracle Femi Lazarus",
+          "featured": false
+        },
+        {
+          "id": "b5",
+          "title": "From Love to Lost",
+          "image": "/uploads/book-5.jpg",
+          "description": "Miracle Femi Lazarus",
+          "featured": false
+        },
+        {
+          "id": "b6",
+          "title": "Silent Marriage Killers",
+          "image": "/uploads/book-6.jpg",
+          "description": "Miracle Femi Lazarus",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "branding",
+      "title": "Branding",
+      "theme": "cream",
+      "layout": "wide",
+      "visible": true,
+      "description": "Complete brand identity systems.",
+      "items": [
+        {
+          "id": "br1",
+          "title": "Dinah’s Couture Brand Identity",
+          "image": "/uploads/branding-dinahs-couture.jpg",
+          "description": "Logo, pattern, colour palette and merchandise mockups",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "logo-presentations",
+      "title": "Logo Presentations",
+      "theme": "cream",
+      "layout": "wide",
+      "visible": true,
+      "description": "Logos presented across real-world applications.",
+      "items": [
+        {
+          "id": "lp1",
+          "title": "The Graced Ventures",
+          "image": "/uploads/logo-pres-graced.jpg",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "lp2",
+          "title": "Confy Sewlution",
+          "image": "/uploads/logo-pres-confy.jpg",
+          "description": "",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "calendar-designs",
+      "title": "Calendar Designs",
+      "theme": "grey",
+      "layout": "carousel",
+      "visible": true,
+      "description": "Wall calendars for Kamoby Tech.",
+      "items": [
+        {
+          "id": "c1",
+          "title": "Kamoby Tech Calendar",
+          "image": "/uploads/calendar-1.jpg",
+          "description": "",
+          "featured": true
+        },
+        {
+          "id": "c2",
+          "title": "Kamoby Tech Calendar",
+          "image": "/uploads/calendar-2.jpg",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "c3",
+          "title": "Kamoby Tech Calendar",
+          "image": "/uploads/calendar-3.jpg",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "c4",
+          "title": "Kamoby Tech Calendar",
+          "image": "/uploads/calendar-4.jpg",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "c5",
+          "title": "Kamoby Tech Calendar",
+          "image": "/uploads/calendar-5.jpg",
+          "description": "",
+          "featured": false
+        },
+        {
+          "id": "c6",
+          "title": "Kamoby Tech Calendar",
+          "image": "/uploads/calendar-6.jpg",
+          "description": "",
+          "featured": false
+        }
+      ]
+    }
+  ]
+}

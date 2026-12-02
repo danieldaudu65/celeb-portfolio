@@ -1,0 +1,35 @@
+# Render Blueprint — sets up the portfolio API (the server/ folder) automatically.
+# Render → New + → Blueprint → pick this repo. Render reads this file.
+# Secret values marked "sync: false" are asked for during setup (paste them from server/.env).
+services:
+  - type: web
+    name: caleb-port-api
+    runtime: node
+    plan: free
+    region: frankfurt          # closest Render region to Nigeria
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB
+        value: caleb_portfolio
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      - key: CLOUDINARY_FOLDER
+        value: caleb-portfolio
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true    # Render creates a strong random value for you
+      - key: CLIENT_ORIGIN
+        sync: false            # e.g. https://calebport.netlify.app

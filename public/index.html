@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caleb Ozovehe — Graphics Designer Portfolio</title>
+  <meta name="description" content="Portfolio of Caleb Ozovehe, graphics designer: logo design, event branding, flyers, book covers, brand identity and calendars.">
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <a href="#home" class="brand"><span class="brand-mark"></span><span data-bind="profile.name">Caleb Ozovehe</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a>
+      <a href="#cv">CV</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Cover (page 1 of the PDF) -->
+    <section class="cover cream" id="home">
+      <div class="cover-square"></div>
+      <div class="cover-text">
+        <h1 data-bind="profile.name">Caleb Ozovehe</h1>
+        <p class="cover-title" data-bind="profile.title">Graphics Designer</p>
+        <p class="cover-tag" data-bind="profile.tagline">Portfolio</p>
+        <a href="#work" class="btn">View my work</a>
+      </div>
+      <img class="cover-photo" data-src="profile.coverPhoto" alt="Portrait of Caleb Ozovehe">
+    </section>
+
+    <!-- About (page 2) -->
+    <section class="about" id="about">
+      <div class="about-text cream">
+        <div class="square sm"></div>
+        <h2 data-bind="profile.aboutHeading">Hello! I’m Caleb Ozovehe</h2>
+        <div id="aboutParas"></div>
+      </div>
+      <div class="about-photo">
+        <img data-src="profile.photo" alt="Caleb Ozovehe">
+      </div>
+    </section>
+
+    <!-- CV (page 3) -->
+    <section class="cv" id="cv">
+      <aside class="cv-side maroon">
+        <div class="square sm light"></div>
+        <p class="cv-name" data-bind="profile.name"></p>
+        <p class="cv-role" data-bind="profile.title"></p>
+        <div class="cv-contacts" id="cvContacts"></div>
+        <p class="cv-big">CV</p>
+      </aside>
+      <div class="cv-main cream">
+        <div class="cv-col">
+          <h3>Skill Set</h3>
+          <ul class="skills" id="skills"></ul>
+          <h3>Education &amp; Qualifications</h3>
+          <dl class="timeline" id="education"></dl>
+          <h3>Awards</h3>
+          <dl class="timeline" id="awards"></dl>
+          <h3>Reference</h3>
+          <p class="small" data-bind="cv.reference"></p>
+        </div>
+        <div class="cv-col">
+          <h3>Work Experience</h3>
+          <div id="experience"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contents (page 4) -->
+    <section class="contents cream" id="work">
+      <div class="contents-box">
+        <div class="square dark"></div>
+        <h2 class="contents-head">Content</h2>
+        <ol class="contents-list" id="contentsList"></ol>
+      </div>
+      <img class="contents-ghost" data-src="profile.photo" alt="" aria-hidden="true">
+    </section>
+
+    <!-- Work sections (pages 5–23) are added here -->
+    <div id="sections"></div>
+
+    <!-- Contact (page 24) -->
+    <section class="contact maroon" id="contact">
+      <div class="contact-inner">
+        <h2>Let’s work together</h2>
+        <p class="contact-lead">Need a logo, flyer, book cover or a full brand? Send a message.</p>
+        <div class="contact-card">
+          <p class="contact-label">Contact:</p>
+          <p class="contact-name" data-bind="profile.name"></p>
+          <div id="contactLinks"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> <span data-bind="profile.name"></span>. All rights reserved.</span>
+  </footer>
+
+  <!-- Image viewer -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+    <figure>
+      <img id="lbImg" alt="">
+      <figcaption><strong id="lbTitle"></strong><span id="lbDesc"></span></figcaption>
+    </figure>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
+  <script src="/js/site.js"></script>
+</body>
+</html>
