@@ -1,0 +1,12 @@
+# Only the website goes to Vercel. The server lives on Render.
+server
+data
+node_modules
+dist
+.env
+.env.*
+README.md
+START-WEBSITE.bat
+start-mac.command
+render.yaml
+netlify.toml

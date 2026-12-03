@@ -8,7 +8,7 @@
 //      → uses the LIVE server on Render below
 //
 //  Paste your Render address here (no slash at the end):
-export const LIVE_API_URL = 'https://YOUR-RENDER-SERVICE.onrender.com';
+export const LIVE_API_URL = 'https://celeb-portfolio.onrender.com';
 
 //  Optional: set VITE_API_URL (in .env or on Netlify) to force a specific server.
 // ============================================================
